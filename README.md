@@ -16,35 +16,59 @@
 - 🌐 Web Technologies  
 - 📱 Digital Solutions  
 - 🔐 Technology and Security  
-- 📚 Continuous Learning  
+- 📚 Continuous Learning
+- 
+---
 
 ## 🛠️ Tech Stack
 
+### 💻 Languages
 <p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
-  
+</p>
+
+### ⚛️ Frontend
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain.svg" width="40"/>
+</p>
+
+### 🧠 Backend
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="40"/>
+  <img src="https://seeklogo.com/images/F/fastify-logo-4FAF6F31F1-seeklogo.com.png" width="40"/>
+</p>
+
+### 🗄️ Database & ORM
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40"/>
+</p>
+
+- Drizzle ORM
+
+
 ---
 
 ## 👤 Contacts
 
 <p align="left">
-  <a href="https://www.instagram.com/SEU_INSTAGRAM" target="_blank">
+  <a href="https://www.instagram.com/cy.belle._" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
-  <a href="https://www.facebook.com/SEU_FACEBOOK" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-  </a>
-  <a href="https://wa.me/SEU_NUMERO_WHATSAPP" target="_blank">
+
+  <a href="https://wa.me/2385881409" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
-  <a href="https://discord.gg/SEU_DISCORD" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+
+  <a href="mailto:aracymonteiro26@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
----
 
 🌟 *Learning every day, one step at a time.*
 
