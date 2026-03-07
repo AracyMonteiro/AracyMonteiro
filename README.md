@@ -1,14 +1,16 @@
-## Hy there, I'm Aracy 👋
+## Hi there, I'm Aracy 👋
 
-👩‍💻 Software Developer in training  
+👩‍💻 Software Developer  
+🎓 Bachelor's Degree in Computer Engineering and Telecommunications  
 🌍 From Cape Verde  
 ✨ Motivated and always learning  
 📚 Passionate about technology and personal growth  
 
-💻 I am a technology enthusiast, currently learning and improving my skills in software development.  
+💻 Technology enthusiast focused on building and improving software solutions.  
 
 🌱 Always open to learning, growing and evolving both personally and professionally.
 
+---
 
 ## 🚀 Interests
 
@@ -16,7 +18,8 @@
 - 🌐 Web Technologies  
 - 📱 Digital Solutions  
 - 🔐 Technology and Security  
-- 📚 Continuous Learning
+- 📚 Continuous Learning  
+
 ---
 
 ## 🛠️ Tech Stack
@@ -29,6 +32,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40"/>
 </p>
+
 
 ---
 
