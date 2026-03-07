@@ -1,7 +1,7 @@
 ## Hi there, I'm Aracy 👋
 
 👩‍💻 Software Developer  
-🎓 Bachelor's Degree in Computer Engineering and Telecommunications  
+🎓 Graduate in Computer Engineering and Telecommunications
 🌍 From Cape Verde  
 ✨ Motivated and always learning  
 📚 Passionate about technology and personal growth  
